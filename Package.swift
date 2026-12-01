@@ -26,7 +26,7 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-log.git", from: "1.10.1"),
         .package(url: "https://github.com/avgx/RequestResponse.git", from: "2.0.1"),
         .package(url: "https://github.com/avgx/EncodeDecode.git", from: "1.0.5"),
-        .package(url: "https://github.com/avgx/DebugThings.git", "2.0.0"..<"4.0.0")
+        .package(url: "https://github.com/avgx/DebugThings.git", from: "3.1.1")
     ],
     targets: [
         .target(
